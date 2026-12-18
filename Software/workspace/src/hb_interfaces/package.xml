@@ -9,7 +9,7 @@
 <package format="3">
   <name>hb_interfaces</name>
   <version>1.0.0</version>
-  <description>Pose2D and Poses2D: robot poses on the arena, published on /bot_pose by hb_odometry.</description>
+  <description>Pose2D and Poses2D: robot poses on the arena, published on /bot_pose by hb_perception.</description>
   <maintainer email="helpdesk@e-yantra.org">e-Yantra</maintainer>
   <license>Proprietary</license>
 

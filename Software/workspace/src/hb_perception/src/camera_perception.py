@@ -28,7 +28,7 @@ x to the right, y down, in centimetres. Heading w in radians: 0 faces +x, -pi/2
 faces up, and it grows clockwise.
 
 Run (stop any other program that uses the camera first):
-    ros2 run hb_odometry holonomic_perception.py --ros-args \\
+    ros2 run hb_perception camera_perception.py --ros-args \\
         -p calib:=$HOME/task_4a/ost.yaml -p camera_index:=0 -p bot_height_cm:=10.0
 
 Parameters:
@@ -96,7 +96,7 @@ def wrap(angle):
 
 class Perception(Node):
     def __init__(self):
-        super().__init__("holonomic_perception")
+        super().__init__("camera_perception")
 
         calib = os.path.expanduser(self.declare_parameter("calib", "").value)
         camera_index = int(self.declare_parameter("camera_index", 0).value)
@@ -260,7 +260,7 @@ def main(args=None):
     except KeyboardInterrupt:
         pass
     except RuntimeError as e:
-        print(f"[holonomic_perception] ERROR: {e}")
+        print(f"[camera_perception] ERROR: {e}")
     finally:
         if node is not None:
             node.destroy_node()

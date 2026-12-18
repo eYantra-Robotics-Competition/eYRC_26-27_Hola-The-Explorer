@@ -4,14 +4,14 @@
 # Sharing or redistribution of this material, in whole or in part, is not permitted.
 
 cmake_minimum_required(VERSION 3.8)
-project(hb_odometry)
+project(hb_perception)
 
 find_package(ament_cmake REQUIRED)
 
 # The node is a plain rclpy script; ament_cmake installs it executable so
-# `ros2 run hb_odometry holonomic_perception.py` finds it.
+# `ros2 run hb_perception camera_perception.py` finds it.
 install(PROGRAMS
-  src/holonomic_perception.py
+  src/camera_perception.py
   DESTINATION lib/${PROJECT_NAME}
 )
 

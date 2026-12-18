@@ -7,7 +7,7 @@
   Sharing or redistribution of this material, in whole or in part, is not permitted.
 -->
 <package format="3">
-  <name>hb_odometry</name>
+  <name>hb_perception</name>
   <version>1.0.0</version>
   <description>The perception node: finds the robots' ArUco markers in the overhead camera and publishes their poses on /bot_pose.</description>
   <maintainer email="helpdesk@e-yantra.org">e-Yantra</maintainer>
