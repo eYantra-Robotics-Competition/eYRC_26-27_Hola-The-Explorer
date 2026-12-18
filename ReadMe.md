@@ -88,9 +88,12 @@ Stage 1 runs entirely in simulation; hardware arrives in Stage 2.
 │       ├── arduino/hb_firmware/             # for the Arduino IDE
 │       └── platformio/hb_firmware/          # for PlatformIO
 └── Software/
+    ├── scripts/task_4a/arena_check.py       # Task 4A arena and camera check
     └── workspace/                           # ROS 2 (colcon) workspace
         └── src/                             # the only tracked folder
             ├── hb_description/              # robot description + launch files
+            ├── hb_interfaces/               # Pose2D, Poses2D: robot poses on /bot_pose
+            ├── hb_odometry/                 # perception node (overhead camera -> /bot_pose)
             ├── shape_interface/             # custom msgs / srvs
             ├── task_1a/task_1a/camera_detection.py
             ├── task_1b/task_1b/inverse_kinematics.py

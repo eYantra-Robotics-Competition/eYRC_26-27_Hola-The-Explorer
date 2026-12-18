@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<!--
+  Copyright (c) 2026 e-Yantra, IIT Bombay. All rights reserved.
+  This source code is the intellectual property of e-Yantra, IIT Bombay,
+  provided solely for eYRC 2026-27 (Theme: Hola The Explorer).
+  Sharing or redistribution of this material, in whole or in part, is not permitted.
+-->
+<package format="3">
+  <name>hb_interfaces</name>
+  <version>1.0.0</version>
+  <description>Pose2D and Poses2D: robot poses on the arena, published on /bot_pose by hb_odometry.</description>
+  <maintainer email="helpdesk@e-yantra.org">e-Yantra</maintainer>
+  <license>Proprietary</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>rosidl_default_generators</buildtool_depend>
+
+  <exec_depend>rosidl_default_runtime</exec_depend>
+
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
