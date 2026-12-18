@@ -83,6 +83,10 @@ Stage 1 runs entirely in simulation; hardware arrives in Stage 2.
 .
 ├── assets/                                  # theme media
 ├── bonus_task/                              # Task 0 bonus (turtlesim)
+├── Hardware/
+│   └── firmware/task_5/                     # ESP32 robot firmware (Task 5)
+│       ├── arduino/hb_firmware/             # for the Arduino IDE
+│       └── platformio/hb_firmware/          # for PlatformIO
 └── Software/
     └── workspace/                           # ROS 2 (colcon) workspace
         └── src/                             # the only tracked folder
